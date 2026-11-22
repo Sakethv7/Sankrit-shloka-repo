@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-15",
+  "last_updated": "2026-11-22",
   "weekly": {
     "2026-W04": {
       "ids": [
@@ -461,6 +461,22 @@
         "vs-1",
         "bg-2.47"
       ]
+    },
+    "2026-W46": {
+      "ids": [
+        "ganesha-shloka",
+        "saraswati-vandana",
+        "bg-6.5",
+        "bg-9.22",
+        "shiva-mahamrityunjaya",
+        "vs-1",
+        "devi-stuti",
+        "shiva-panchakshari",
+        "gayatri",
+        "bg-2.47",
+        "bg-4.7",
+        "bg-18.66"
+      ]
     }
   },
   "daily_devata": {
@@ -676,6 +692,13 @@
     "2026-11-18": "devi-stuti",
     "2026-11-19": "bg-4.7",
     "2026-11-20": "bg-9.22",
-    "2026-11-21": "bg-9.22"
+    "2026-11-21": "bg-9.22",
+    "2026-11-22": "shiva-panchakshari",
+    "2026-11-23": "shiva-panchakshari",
+    "2026-11-24": "bg-9.22",
+    "2026-11-25": "saraswati-vandana",
+    "2026-11-26": "devi-stuti",
+    "2026-11-27": "ganesha-shloka",
+    "2026-11-28": "gayatri"
   }
 }
